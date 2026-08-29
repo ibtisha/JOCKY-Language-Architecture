@@ -57,7 +57,7 @@ Syntax:
 SEARCH FILE <path>
 
 Example:
-SEARCH FILE <malware.exe>
+SEARCH FILE <malware.exe> IN <folder>
 
 Meaning:
 searches for specific file using the provided path or the file identifier

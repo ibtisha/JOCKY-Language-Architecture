@@ -15,8 +15,7 @@ SYSTEM INFO
 LIST FILES .
 ENCRYPT FILE hello.txt
 HASH FILE hello.txt
-SEARCH FILE hello.txt
-PROCESSES
+SEARCH FILE hello.txt IN .
 """
 
 tree=parser.parse(command)
