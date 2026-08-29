@@ -36,8 +36,9 @@ class JockyTransformer(Transformer):
 
     def search_file_command(self, items):
         return {
-             "command": "search_file",
-              "path": str(items[0])
+            "command": "search", 
+            "target": "file",
+            "path": str(items[0])
         }
 
     def start(self, items):
