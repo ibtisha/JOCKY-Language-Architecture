@@ -16,6 +16,7 @@ LIST FILES .
 ENCRYPT FILE hello.txt
 HASH FILE hello.txt
 SEARCH FILE hello.txt IN .
+PROCESSES
 """
 
 tree=parser.parse(command)
